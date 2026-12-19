@@ -56,3 +56,13 @@ function showPackingProgress(quantity) {
 showPackingProgress(3);
 showPackingProgress(1);
 showPackingProgress(0);
+
+function createOrderSummary(productName, price, quantity, isPremium, deliveryType) {
+  const calculateSubtotal = calculateSubtotal(price, quantity);
+  if (calculateSubtotal === 0) {
+    return 'Замовлення неможливо оформити';
+  }
+
+  const calculateDiscount = calculateDiscount(subtotal, isPremium);
+  // const getDeliveryPrice = getDeliveryPrice(deliveryType);
+}
